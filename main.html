@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty: Makeup, Skin Care, Perfume, & Cologne - Macy's Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-top">
+            <div class="logo"> <img src="C:\Users\Hira Apu\Desktop\site\resource\test01.png" alt="Product Name" style="width: 100px; height: 100px;"></div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search Macy's">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <nav class="user-nav">
+                <a href="#"><i class="fas fa-sign-in-alt"></i> Sign In</a>
+                <a href="#"><i class="fas fa-shopping-bag"></i> Bag (0)</a>
+            </nav>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#">Deals</a></li>
+                <li><a href="#">Women</a></li>
+                <li><a href="#">Men</a></li>
+                <li class="active"><a href="#">Beauty</a></li>
+                <li><a href="#">Shoes</a></li>
+                <li><a href="#">Home</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="breadcrumb">
+            <a href="#">Home</a> / <a href="#">Beauty</a> / All Beauty Category
+        </div>
+
+        <h1>Beauty: Makeup, Skin Care, Perfume, & Cologne</h1>
+
+        <div class="content-wrapper">
+            <aside class="sidebar">
+                <h2>Filters</h2>
+                
+                <div class="filter-group">
+                    <h3 onclick="toggleFilter(this)">Category <i class="fas fa-chevron-up"></i></h3>
+                    <ul class="filter-list show">
+                        <li><a href="#">Makeup (1200)</a></li>
+                        <li><a href="#">Skin Care (950)</a></li>
+                        <li><a href="#">Fragrance (700)</a></li>
+                        <li><a href="#">Hair Care (350)</a></li>
+                    </ul>
+                </div>
+
+                <div class="filter-group">
+                    <h3 onclick="toggleFilter(this)">Brand <i class="fas fa-chevron-down"></i></h3>
+                    <ul class="filter-list">
+                        <li><input type="checkbox"> Estée Lauder</li>
+                        <li><input type="checkbox"> Clinique</li>
+                        <li><input type="checkbox"> Lancôme</li>
+                    </ul>
+                </div>
+
+                <div class="filter-group">
+                    <h3 onclick="toggleFilter(this)">Price <i class="fas fa-chevron-down"></i></h3>
+                    <div class="filter-list">
+                        <p>$0 - $50</p>
+                        <p>$50 - $100</p>
+                        <p>$100+</p>
+                    </div>
+                </div>
+
+            </aside>
+
+            <section class="product-listing">
+                <div class="listing-header">
+                    <span class="product-count">3600 Results</span>
+                    <div class="sort-by">
+                        <label for="sort">Sort By:</label>
+                        <select id="sort">
+                            <option value="best">Best Sellers</option>
+                            <option value="new">New Arrivals</option>
+                            <option value="low">Price Low to High</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/250x300?text=Product+1" alt="Product Name">
+                        <p class="brand">Brand Name</p>
+                        <p class="name">Amazing Moisturizing Cream</p>
+                        <p class="price">$45.00</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (150)
+                        </div>
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                    
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/250x300?text=Product+2" alt="Product Name">
+                        <p class="brand">Luxury Brand</p>
+                        <p class="name">Signature Perfume Set</p>
+                        <p class="price price-sale">$99.00 <span class="original-price">$120.00</span></p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (88)
+                        </div>
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                    
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/250x300?text=Product+3" alt="Product Name">
+                        <p class="brand">New Brand</p>
+                        <p class="name">Matte Liquid Lipstick</p>
+                        <p class="price">$22.00</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (45)
+                        </div>
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                    
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/250x300?text=Product+4" alt="Product Name">
+                        <p class="brand">Classic Essentials</p>
+                        <p class="name">Face Cleansing Oil</p>
+                        <p class="price">$35.00</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (12)
+                        </div>
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/250x300?text=Product+5" alt="Product Name">
+                        <p class="brand">Hair Co.</p>
+                        <p class="name">Volume Boosting Shampoo</p>
+                        <p class="price">$18.50</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (290)
+                        </div>
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/250x300?text=Product+6" alt="Product Name">
+                        <p class="brand">Men's Care</p>
+                        <p class="name">Post-Shave Balm</p>
+                        <p class="price">$28.00</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (55)
+                        </div>
+                        <button class="quick-view">Quick View</button>
+                    </div>
+
+                </div>
+
+                <div class="pagination">
+                    <a href="#">&laquo;</a>
+                    <a href="#" class="active">1</a>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <a href="#">&raquo;</a>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="#">Customer Service</a>
+            <a href="#">Shipping & Returns</a>
+            <a href="#">About Us</a>
+        </div>
+        <p>&copy; 2024 Macy's Clone. All rights reserved.</p>
+    </footer>
+
+    <script src="func.js"></script>
+</body>
+</html>
